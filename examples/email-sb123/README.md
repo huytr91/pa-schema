@@ -27,7 +27,7 @@ ocr_branch ───────────────────────
 ## Other domains
 
 - Harness: `problem.audio.example.yaml`, `problem.image.example.yaml` in [pa-harness](https://github.com/huytr91/pa-harness)
-- Model: [multi-domain.md](../../docs/multi-domain.md)
+- [Walk through transcription of a voice note](../../docs/multi-domain.md#transcribe-a-voice-note)
 
 ## Open items (expected)
 
